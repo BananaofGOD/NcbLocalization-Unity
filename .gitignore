@@ -1,0 +1,13 @@
+# Unity (keep .meta for package import)
+*.csproj
+*.sln
+.vs/
+Library/
+Temp/
+Obj/
+*.unity
+*.unitypackage
+
+# OS
+.DS_Store
+Thumbs.db

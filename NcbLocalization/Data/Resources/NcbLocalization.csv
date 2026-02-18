@@ -1,0 +1,95 @@
+key,en,zh_TR,zh_CN,ja
+# ─── FORMAT RULES ───
+# 1. All values wrapped in "double quotes" — commas and special chars are safe inside
+# 2. To write a literal " inside text, use two double quotes: ""  e.g. "He said ""hello"""  → He said "hello"
+# 3. {0} {1} = format args filled by code at runtime  e.g. "Floor {0}" → Floor 5
+# 4. TMPro Rich Text supported: <color=red>text</color> <b>bold</b> <i>italic</i> <size=20>big</size>
+# 5. Lines starting with # are comments (ignored by parser)
+# 6. To add a new language: add a column header (e.g. ko) and fill translations
+# ────────────────────
+# ===== Weapon: Pistol =====
+weapon.pistol.name,"Pistol","手槍","手枪","ピストル"
+weapon.pistol.desc,"Rapid-fire pistol","高速連射手槍","高速连射手枪","高速連射ピストル"
+weapon.pistol.passive_name,"Rapid Fire","高速射擊","高速射击","ラピッドファイア"
+weapon.pistol.passive_desc,"+20% fire rate while owned","持有時所有武器攻速 +20%","持有时所有武器攻速 +20%","所持中全武器の攻撃速度 +20%"
+weapon.pistol.ult_name,"Death Mark","死亡標記","死亡标记","デスマーク"
+weapon.pistol.ult_desc,"Mark enemies for execution","標記敵人處決","标记敌人处决","敵をマークして処刑"
+# ===== Weapon: Shotgun =====
+weapon.shotgun.name,"Shotgun","散彈槍","散弹枪","ショットガン"
+weapon.shotgun.desc,"Devastating at close range","近距離毀滅性打擊","近距离毁灭性打击","近距離で壊滅的な打撃"
+weapon.shotgun.passive_name,"Close Quarters","近身壓制","近身压制","近距離制圧"
+weapon.shotgun.passive_desc,"More damage the closer you are","越近傷害越高","越近伤害越高","近いほどダメージ増加"
+weapon.shotgun.ult_name,"Power Punch","重拳出擊","重拳出击","パワーパンチ"
+weapon.shotgun.ult_desc,"Devastating melee punch","毀滅性近戰重拳","毁灭性近战重拳","壊滅的な近接パンチ"
+# ===== Weapon: Rocket =====
+weapon.rocket.name,"Rocket Launcher","火箭炮","火箭炮","ロケットランチャー"
+weapon.rocket.desc,"Explosive projectile launcher","爆炸性投射物發射器","爆炸性投射物发射器","爆発性の投射物ランチャー"
+weapon.rocket.passive_name,"Blast Armor","防爆裝甲","防爆装甲","ブラストアーマー"
+weapon.rocket.passive_desc,"Reduce explosion damage taken","降低受到的爆炸傷害","降低受到的爆炸伤害","爆発ダメージ軽減"
+weapon.rocket.ult_name,"Nuke","核彈","核弹","ヌーク"
+weapon.rocket.ult_desc,"Launch a devastating nuclear strike","發射毀滅性核彈攻擊","发射毁灭性核弹攻击","壊滅的な核攻撃を発射"
+# ===== Weapon: Melee =====
+weapon.melee.name,"Melee Weapon","近戰武器","近战武器","近接武器"
+weapon.melee.desc,"Heavy melee strikes","重型近戰攻擊","重型近战攻击","重近接攻撃"
+weapon.melee.passive_name,"Parry Master","格擋大師","格挡大师","パリィマスター"
+weapon.melee.passive_desc,"Increased parry window","增加 Parry 判定窗口","增加 Parry 判定窗口","パリィ判定時間延長"
+weapon.melee.ult_name,"Perfect Block","完美格擋","完美格挡","パーフェクトブロック"
+weapon.melee.ult_desc,"Counter all incoming attacks","反擊所有來襲攻擊","反击所有来袭攻击","すべての攻撃を反撃"
+# ===== Weapon: Grapple =====
+weapon.grapple.name,"Grapple Hook","繩索勾爪","绳索钩爪","グラップルフック"
+weapon.grapple.desc,"Swing and pull towards targets","勾住目標拉近距離","钩住目标拉近距离","ターゲットに引き寄せる"
+weapon.grapple.passive_name,"Agility","靈活身法","灵活身法","アジリティ"
+weapon.grapple.passive_desc,"+Dash charges and air jumps","增加衝刺次數和空中跳躍","增加冲刺次数和空中跳跃","ダッシュ回数とエアジャンプ増加"
+weapon.grapple.ult_name,"TBD","待設計","待设计","未定"
+weapon.grapple.ult_desc,"TBD","待設計","待设计","未定"
+# ===== Passive Skills (display names in passive manager) =====
+passive.0,"Gunslinger (Fire Rate)","快槍手（攻速）","快枪手（攻速）","ガンスリンガー（攻撃速度）"
+passive.1,"Close Quarters (Distance DMG)","近身壓制（距離傷害）","近身压制（距离伤害）","近距離制圧（距離ダメージ）"
+passive.2,"Blast Armor (Explosion Resist)","防爆裝甲（爆炸減免）","防爆装甲（爆炸减免）","ブラストアーマー（爆発耐性）"
+passive.3,"Parry Master (Parry Window)","格擋大師（Parry 窗口）","格挡大师（Parry 窗口）","パリィマスター（パリィ時間）"
+passive.4,"Agility (Dash + Air Jump)","靈活身法（Dash + 空中跳）","灵活身法（Dash + 空中跳）","アジリティ（ダッシュ + エアジャンプ）"
+# ===== UI: Pickup / Inventory =====
+ui.pickup_full,"Inventory full!","背包已滿！","背包已满！","インベントリがいっぱい！"
+ui.pickup_full_named,"Inventory full! Cannot pick up {0}","背包已滿！無法拾取 {0}","背包已满！无法拾取 {0}","インベントリがいっぱい！{0}を拾えない"
+ui.pickup_drop_hint,"Switch to pickup weapon, press <color=white><b>[{0}]</b></color> to drop","切換到拾取武器後，按 <color=white><b>[{0}]</b></color> 丟棄騰出空間","切换到拾取武器后，按 <color=white><b>[{0}]</b></color> 丢弃腾出空间","拾得武器に切り替えて<color=white><b>[{0}]</b></color>で捨てる"
+ui.pickup_prompt,"Press E to pick up: {0}","按 E 拾取: {0}","按 E 拾取: {0}","Eキーで拾う: {0}"
+# ===== UI: General =====
+ui.slot,"Slot {0}","Slot {0}","Slot {0}","スロット {0}"
+ui.confirm,"Confirm","確認","确认","確認"
+ui.cancel,"Cancel","取消","取消","キャンセル"
+ui.back,"Back","返回","返回","戻る"
+ui.start,"Start","開始","开始","スタート"
+ui.continue,"Continue","繼續","继续","続ける"
+ui.quit,"Quit","退出","退出","終了"
+ui.retry,"Retry","重試","重试","リトライ"
+ui.pause,"Paused","暫停","暂停","ポーズ"
+ui.resume,"Resume","繼續遊戲","继续游戏","再開"
+# ===== UI: HUD =====
+ui.hud.health,"Health","生命值","生命值","体力"
+ui.hud.dash,"Dash","衝刺","冲刺","ダッシュ"
+ui.hud.ultimate,"Ultimate","大技","大技","アルティメット"
+ui.hud.ready,"Ready","就緒","就绪","準備完了"
+ui.hud.charging,"Charging...","充能中...","充能中...","チャージ中..."
+ui.hud.cooldown,"Cooldown","冷卻中","冷却中","クールダウン"
+# ===== UI: Game Flow =====
+ui.floor,"Floor {0}","第 {0} 層","第 {0} 层","{0} 階"
+ui.boss,"BOSS","BOSS","BOSS","ボス"
+ui.victory,"Victory!","勝利！","胜利！","勝利！"
+ui.defeat,"Defeat","失敗","失败","敗北"
+ui.time,"Time","時間","时间","タイム"
+# ===== UI: Upgrade / Lottery =====
+ui.upgrade.choose,"Choose an upgrade","選擇升級","选择升级","アップグレードを選択"
+ui.upgrade.skip,"Skip","跳過","跳过","スキップ"
+ui.relic.full,"Relic slots full","遺物欄位已滿","遗物栏位已满","レリックスロットが満杯"
+# ===== Settings =====
+settings.language,"Language","語言","语言","言語"
+settings.language.en,"English","英文","英文","英語"
+settings.language.zh_TR,"Traditional Chinese","繁體中文","繁体中文","繁体字中国語"
+settings.language.zh_CN,"Simplified Chinese","簡體中文","简体中文","簡体字中国語"
+settings.language.ja,"Japanese","日文","日文","日本語"
+settings.sfx_volume,"SFX Volume","音效音量","音效音量","効果音量"
+settings.music_volume,"Music Volume","音樂音量","音乐音量","音楽音量"
+settings.master_volume,"Master Volume","主音量","主音量","マスター音量"
+settings.fullscreen,"Fullscreen","全螢幕","全屏","フルスクリーン"
+settings.resolution,"Resolution","解析度","分辨率","解像度"
+settings.vsync,"V-Sync","垂直同步","垂直同步","垂直同期"
