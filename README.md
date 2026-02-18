@@ -1,13 +1,13 @@
 # NcbLocalization + NcbSave
 
-Unity 本地化系統 + EasySave 3 統一存檔，適合 Roguelike / 獨立遊戲。  
-CSV 驅動、TMPro 支援、多語言切換、自動偵測系統語言、偏好持久化。
+Unity 本地化系統 + EasySave 3
+CSV 驅動、TMPro 支援、多語言切換、自動偵測系統語言
 
 ## 功能
 
 - **CSV 翻譯表** — 一目了然、易俾 AI/翻譯員處理、支援 `{0}` 格式化、TMPro Rich Text
 - **NcbLocalizedTMP** — 掛喺 TMPro 上，填 key 即翻譯
-- **系統語言偵測** — 第一次開 game 自動揀最近語言，繁體台灣/香港 → zh_TR
+- **系統語言偵測** 
 - **偏好持久化** — 用 Easy Save 3 存語言選擇，單檔方便 Steam Cloud
 - **NeoFPS 選單整合** — `NcbOptionsMenuLanguage` 可插入 Settings 面板
 
